@@ -2,6 +2,9 @@
 
 A modern, responsive blog preview card component built with HTML and CSS, featuring gradient designs and accessibility best practices.
 
+## Domain
+
+Click here <a href="https://sondosalkhawaja.github.io/Blog-Card-2.0/">Blog Card</a> to see the full project.
 
 ## Features
 
