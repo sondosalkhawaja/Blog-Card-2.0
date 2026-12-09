@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta author="Sondos Alkhawaja">
+  <meta description="A modern blog card design featuring gradient SVG illustrations, semantic HTML5 structure, and responsive CSS styling.">
+  <meta name="keywords" content="HTML5, CSS3, SVG, Blog Card, Web Design, Frontend Development, Responsive Design, Gradient Illustration">
+  <title>Blog Card by Sondos Alkhawaja</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body>
+  <main>
+    <article class="card" tabindex="0">
+      <div class="card-image" aria-hidden="true">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F6DC43" />
+              <stop offset="50%" stop-color="#FF2DF1" />
+              <stop offset="100%" stop-color="#A5158C" />
+            </linearGradient>
+          </defs>
+          <path fill="url(#grad1)" d="M50,15 C65,15 75,25 75,40 C75,55 65,65 50,65 C35,65 25,55 25,40 C25,25 35,15 50,15 Z" />
+          <path fill="url(#grad1)" d="M30,70 C30,75 35,80 40,80 L60,80 C65,80 70,75 70,70 L70,65 L30,65 L30,70 Z" />
+        </svg>
+      </div>
+      <div class="card-tag">Web Development</div>
+      <p class="card-date">Published Dec 7 2026</p>
+      <h1 class="card-title">
+        <a href="#">HTML & CSS Foundations</a>
+      </h1>
+<p class="card-description">In today's digital landscape, HTML defines what users see and CSS controls how they see it. 
+  These foundational skills remain indispensable regardless of which frameworks or tools you use later. Click to see more!</p>
+      <div class="card-author">
+        <div class="author-avatar" aria-hidden="true">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F6DC43" />
+                <stop offset="50%" stop-color="#FF2DF1" />
+                <stop offset="100%" stop-color="#A5158C" />
+              </linearGradient>
+            </defs>
+            <circle cx="50" cy="40" r="25" fill="url(#grad2)" />
+            <ellipse cx="50" cy="85" rx="30" ry="25" fill="url(#grad2)" />
+          </svg>
+        </div>
+        <div class="author-info">
+          <p class="author-name">Sondos Alkhawaja</p>
+          <p class="author-role">Frontend Developer</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>. 
+    Developed by <a href="https://github.com/sondosalkhawaja">Sondos Alkhawaja</a>.
+  </footer>
+</body>
+</html>
